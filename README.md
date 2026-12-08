@@ -21,18 +21,13 @@
 
 | Project | What it does | Highlights |
 |---|---|---|
+| [**network_incident_agent**](https://github.com/Capella35/network_incident_agent) | Turns a cellular network's alarm storm into one incident with a root node, fault type, severity and owning team, plus an ops agent that explains it with cited evidence. Only a human can close or re-route an incident, and that rule is enforced in code | Kafka · Spark Structured Streaming · XGBoost · MLflow promotion gates · PostgreSQL · Grafana · Streamlit · LLM agent with 6 read-only tools · on held-out weeks: 9,370 alarms → 96 incidents, root node ranked #1 in 94%, agent 92% correct with verified citations |
 | [**Customer_Support_Agent**](https://github.com/Capella35/Customer_Support_Agent) | Multi-agent support desk for an online shop that answers from the real order database and remembers each customer | ADK · A2A · MCP tools · input/output guardrails · shared memory · Phoenix tracing · ruff + mypy gates |
 | [**Query_Cost_Guard**](https://github.com/Capella35/Query_Cost_Guard) | Pre-run check for analytics SQL: allows, warns, rewrites or blocks queries before they cause wrong results, runaway joins or surprise bills | sqlglot AST rules · DuckDB & BigQuery dry runs · MCP server · Superset hook · Claude API · OpenTelemetry |
 | [**voice_agent**](https://github.com/Capella35/voice_agent) | "Aurora" hotel-reservations voice agent: STT → router → LLM → RAG & tools → TTS | LiveKit · WebRTC VAD & barge-in · EN/ES routing · SQLite FTS5 RAG · red-team evals · capacity planning |
 | [**Moment_RAG**](https://github.com/Capella35/Moment_RAG) | Topic-shift "moment" chunking vs. fixed-window RAG on a 70-min lecture transcript | Hybrid embeddings + BM25 with RRF · LLM judge · hit@5 rose from 17/21 to 20/21 |
 | [**Agentic_Router_RAG**](https://github.com/Capella35/Agentic_Router_RAG) | Agentic RAG that routes each question to docs, 10-K filings or live web search before retrieving | Router prompt · Qdrant · OpenAI · Colab-ready notebook |
 | [**mock_interview_coach**](https://github.com/Capella35/mock_interview_coach) | Interview prep agent that reads a resume, LinkedIn export and job description, then builds a sourced Fact Sheet and Match/Gap Map. Spoken mock interviews with recruiter, technical and hiring-manager personas come in later milestones | Groq · Pydantic · role packs (starting with FDE) · PII redaction and a private-data pre-commit hook · dry-run mode · pytest |
-
-## 🚧 Building now
-
-| Project | What it will do | Planned stack |
-|---|---|---|
-| [**network_incident_agent**](https://github.com/Capella35/network_incident_agent) | Turns a cellular network's alarm storm into one incident with a root cause, severity and owning team, plus an ops agent that explains it with cited evidence. Only a human can close or re-route an incident, and that rule is enforced in code | Kafka · Spark Structured Streaming · XGBoost · MLflow · PostgreSQL · Grafana · Streamlit · Groq agent · real Telecom Italia Milan traffic data |
 
 ## 🛠️ Tech stack
 
